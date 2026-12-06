@@ -10,7 +10,7 @@ import java.util.Comparator;
 public class ArraysMethod01 {
     public static void main(String[] args) {
 
-        Integer[] integers = {1, 20, 90};
+        Integer[] integers = {3, 20, 90};
         //遍历数组
 //        for(int i = 0; i < integers.length; i++) {
 //            System.out.println(integers[i]);
