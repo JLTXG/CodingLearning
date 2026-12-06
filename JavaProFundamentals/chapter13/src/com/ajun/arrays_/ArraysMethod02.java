@@ -38,10 +38,11 @@ public class ArraysMethod02 {
 
         //equals 比较两个数组元素内容是否完全一致
         Integer[] arr2 = {1, 2, 90, 123};
+        Integer[] arr3 = {1, 2, 90, 123};
         //老韩解读
         //1. 如果arr 和 arr2 数组的元素一样，则方法true;
         //2. 如果不是完全一样，就返回 false
-        boolean equals = Arrays.equals(arr, arr2);
+        boolean equals = Arrays.equals(arr3, arr2);
         System.out.println("equals=" + equals);
 
         //asList 将一组值，转换成list
