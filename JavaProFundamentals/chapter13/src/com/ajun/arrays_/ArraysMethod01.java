@@ -12,11 +12,11 @@ public class ArraysMethod01 {
 
         Integer[] integers = {3, 20, 90};
         //遍历数组
-//        for(int i = 0; i < integers.length; i++) {
-//            System.out.println(integers[i]);
-//        }
+        for(int i = 0; i < integers.length; i++) {
+            System.out.println(integers[i]);
+        }
         //直接使用Arrays.toString方法，显示数组
-//        System.out.println(Arrays.toString(integers));//
+        System.out.println(Arrays.toString(integers));//
 
         //演示 sort方法的使用
 
