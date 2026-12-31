@@ -20,6 +20,21 @@ public class Collections_ {
         list.add("king");
         list.add("milan");
         list.add("tom");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
+        list.add("Lei");
 
         Collections.reverse(list);
         System.out.println(list);
@@ -39,6 +54,28 @@ public class Collections_ {
         System.out.println(list);
 
         Collections.swap(list, 3, 1);
+        System.out.println(list);
+
+        System.out.println("自然顺序最大元素 = " + Collections.max(list));
+
+        Object maxObject = Collections.max(list, new Comparator<>() {
+            @Override
+            public int compare(Object o1, Object o2) {
+                return ((String) o1).length() - ((String) o2).length();
+            }
+        });
+        System.out.println("长度最大元素 = " + maxObject);
+
+        System.out.println("Lei出现的次数 = " + Collections.frequency(list, "Lei"));
+
+        ArrayList arrayList = new ArrayList();
+        for (int i = 0; i < list.size(); i++) {
+            arrayList.add("");
+        }
+        Collections.copy(arrayList, list);
+        System.out.println(arrayList);
+
+        Collections.replaceAll(list, "Lei", "雷");
         System.out.println(list);
 
 //        reverse(List)：反转 List 中元素的顺序
@@ -71,11 +108,11 @@ public class Collections_ {
 //        System.out.println("交换后的情况");
 //        System.out.println("list=" + list);
 //
-//        //Object max(Collection)：根据元素的自然顺序，返回给定集合中的最大元素
-//        System.out.println("自然顺序最大元素=" + Collections.max(list));
-//        //Object max(Collection，Comparator)：根据 Comparator 指定的顺序，返回给定集合中的最大元素
+//        //Object maxObject(Collection)：根据元素的自然顺序，返回给定集合中的最大元素
+//        System.out.println("自然顺序最大元素=" + Collections.maxObject(list));
+//        //Object maxObject(Collection，Comparator)：根据 Comparator 指定的顺序，返回给定集合中的最大元素
 //        //比如，我们要返回长度最大的元素
-//        Object maxObject = Collections.max(list, new Comparator() {
+//        Object maxObject = Collections.maxObject(list, new Comparator() {
 //            @Override
 //            public int compare(Object o1, Object o2) {
 //                return ((String)o1).length() - ((String)o2).length();
